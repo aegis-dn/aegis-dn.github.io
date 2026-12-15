@@ -30,7 +30,7 @@ You have, or are close to finishing, an **MSc in Computing, Electronics, Energy 
 | DC5 | [Privacy-Preserving Energy Flexibility Quantification for EDCs](/positions/dc05/) | Imperial College London | United Kingdom | <span class="status-badge status-open">open</span> |
 | DC6 | [Flexibility Modeling and Forecasting for EDC Fleets](/positions/dc06/) | Technical University of Denmark | Denmark | <span class="status-badge status-open">open</span> |
 | DC7 | [Carbon-Aware Neural Architecture Search (NAS)](/positions/dc07/) | Technical University of Denmark | Denmark | <span class="status-badge status-open">open</span> |
-| DC8 | [Grid-Aware AI Workload Mobility for the Computing Continuum](/positions/dc08/) | Technische Universität Berlin | Germany | <span class="status-badge status-open">open</span> |
+| DC8 | [Grid-Aware AI Workload Mobility for the Computing Continuum](/positions/dc08/) | Technische Universität Berlin | Germany | <span class="status-badge status-closed">closed</span> |
 | DC9 | [Intent-Driven Power Management and Facilities Control](/positions/dc09/) | Lund University | Sweden | <span class="status-badge status-open">open</span> |
 | DC10 | [Privacy and Safety for Carbon-Aware Site-Level Workload Management](/positions/dc10/) | Dell Technologies (degree: Imperial College London) | Ireland | <span class="status-badge status-closed">closed</span> |
 | DC11 | [End-to-End Energy Modeling for Distributed AI Services](/positions/dc11/) | Aalto University | Finland | <span class="status-badge status-open">open</span> |
