@@ -6,8 +6,8 @@ permalink: /
 **AEGIS — Adaptive Grid-Interactive Edge Datacenter Fleets** is a European research and training network. It teaches datacenters to work with the power grid: to use less energy, follow clean power, and help keep the grid steady. AEGIS is funded by the EU and trains 15 PhD students from 2026 to 2030.
 
 <div class="cta-box" markdown="1">
-**We are recruiting 15 Doctoral Candidates (PhD positions) across Europe.**
-Applications are open now; start dates run from February to September 2027.
+**Most of our 15 doctoral positions are now closed to new applications.**
+Expressions of interest remain open for TU Wien and Imperial. Further calls at DTU and TDC NET are opening soon; Ericsson recruitment is deferred.
 [See the open positions →](/positions/){: .cta-link}
 </div>
 

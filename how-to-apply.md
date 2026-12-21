@@ -13,10 +13,10 @@ permalink: /how-to-apply/
 
 ## Where to apply
 
-There are two ways to apply:
+First check the current status on the [positions page](/positions/). Most positions are now closed to new applications. For the remaining positions:
 
 - Each host institution will publish an **official vacancy** for its position. As these go live, we link them from the [position pages](/positions/).
-- You can also apply now, or register your interest, through the **central AEGIS application portal**, which is linked on every [position page](/positions/). Name the position or positions you want.
+- You can register your interest through the [central AEGIS portal](https://zrec.eu/mW1f0) for positions marked open for interest or opening soon. Name the position or positions you want. This does not replace the formal application required by the host.
 
 First check that you meet the [eligibility rules](/job-requirements/).
 
@@ -26,7 +26,7 @@ First check that you meet the [eligibility rules](/job-requirements/).
 2. **Interview** — an online interview, which may include a short discussion of your own work.
 3. **Offer** — made by the host institution.
 
-Applications are open now and reviewed as they arrive. Start dates run from February to September 2027.
+Follow the deadline and start date in the official host vacancy. Recruitment for DC14 is deferred; its opening date is not yet confirmed.
 
 ## Equal opportunities
 
