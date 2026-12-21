@@ -11,9 +11,6 @@ Expressions of interest remain open for TU Wien and Imperial. Further calls at D
 [See the open positions →](/positions/){: .cta-link}
 </div>
 
-**Postdoc at DTU Compute: applications closed.**
-[View the position description](/positions/#postdoc-in-software-systems-integration-modeling-and-simulation-for-sustainable-datacenter-fleets).
-
 ## The challenge
 
 Edge datacenters — small computing sites close to where data is produced — are spreading fast, driven by AI. But the power grid is under strain, and Europe wastes large amounts of clean energy because supply, demand, and grid limits do not match. Today, datacenters sit on the grid as passive loads, blind to its needs.
