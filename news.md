@@ -4,14 +4,14 @@ permalink: /news/
 ---
 
 ## Postdoctoral position at DTU Compute
-*Application deadline: 31 October 2026*
+**Applications closed.**
 
-AEGIS is recruiting a postdoc to build the shared interfaces, co-simulation framework, and benchmarks that integrate the network's 15 PhD projects. [View the official vacancy and apply](https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/7991/).
+Applications are closed for the postdoc position at DTU Compute, which focuses on the shared interfaces, co-simulation framework, and benchmarks that integrate the network's 15 PhD projects. [View the position description](/positions/#postdoc-in-software-systems-integration-modeling-and-simulation-for-sustainable-datacenter-fleets).
 
-## 15 PhD positions now open
-*Open now*
+## Doctoral recruitment update
+*December 21, 2026*
 
-AEGIS is recruiting 15 fully funded PhD positions (Doctoral Candidates) across Europe. Applications are open now and reviewed as they arrive. See the [open positions](/positions/) and [how to apply](/how-to-apply/).
+Most of the 15 doctoral positions are now closed to new applications. Expressions of interest remain open for TU Wien and Imperial. Further calls at DTU and TDC NET are opening soon; Ericsson recruitment is deferred. See the [current position status](/positions/) and [how to apply](/how-to-apply/).
 
 ## The project starts
 *1 October 2026*

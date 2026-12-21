@@ -48,12 +48,14 @@ You have, or are close to finishing, an **MSc in Computing, Electronics, Energy 
 
 You may express interest in **more than one remaining** position — tell us your order of preference in your motivation letter. See [how to apply](/how-to-apply/).
 
-## Project team openings
+## Project team position
 
 ### Postdoc in software systems integration, modeling, and simulation for sustainable datacenter fleets
 
-DTU Compute is recruiting a postdoc to build the shared interface schema, co-simulation framework, and benchmarks that integrate the 15 PhD projects across 10 European partners. The postdoc will also publish research that cuts across the network's individual projects.
+This postdoc position at DTU Compute focuses on building the shared interface schema, co-simulation framework, and benchmarks that integrate the 15 PhD projects across 10 European partners. The role also includes publishing research that cuts across the network's individual projects.
 
-**Application deadline:** 31 October 2026.
+<span class="status-badge status-closed">closed</span>
 
-[View the official vacancy and apply →](https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/7991/){: .cta-link}
+Applications for this position are closed.
+
+[Original host vacancy](https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/7991/)

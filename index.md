@@ -11,13 +11,8 @@ Expressions of interest remain open for TU Wien and Imperial. Further calls at D
 [See the open positions →](/positions/){: .cta-link}
 </div>
 
-<div class="cta-box" markdown="1">
-**Project team opening: postdoc at DTU Compute.**
-Join AEGIS to build the shared interfaces, co-simulation framework, and benchmarks that integrate the 15 PhD projects across the network.
-[View the postdoc vacancy and apply →](https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/7991/){: .cta-link}
-
-Application deadline: **31 October 2026**.
-</div>
+**Postdoc at DTU Compute: applications closed.**
+[View the position description](/positions/#postdoc-in-software-systems-integration-modeling-and-simulation-for-sustainable-datacenter-fleets).
 
 ## The challenge
 
