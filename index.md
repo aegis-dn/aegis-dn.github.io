@@ -7,7 +7,7 @@ permalink: /
 
 <div class="cta-box" markdown="1">
 **Most of our 15 doctoral positions are now closed to new applications.**
-Expressions of interest remain open for TU Wien and Imperial. Further calls at DTU and TDC NET are opening soon; Ericsson recruitment is deferred.
+[DC06 at DTU](/positions/dc06/) is open for applications until January 31, 2027. Expressions of interest remain open for TU Wien and Imperial. DC01 at DTU and DC15 at TDC NET are opening soon; Ericsson recruitment is deferred.
 [See the open positions →](/positions/){: .cta-link}
 </div>
 

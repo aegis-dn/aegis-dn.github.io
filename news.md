@@ -9,9 +9,9 @@ permalink: /news/
 Applications are closed for the postdoc position at DTU Compute, which focuses on the shared interfaces, co-simulation framework, and benchmarks that integrate the network's 15 PhD projects. [View the position description](/positions/#postdoc-in-software-systems-integration-modeling-and-simulation-for-sustainable-datacenter-fleets).
 
 ## Doctoral recruitment update
-*December 21, 2026*
+*December 22, 2026*
 
-Most of the 15 doctoral positions are now closed to new applications. Expressions of interest remain open for TU Wien and Imperial. Further calls at DTU and TDC NET are opening soon; Ericsson recruitment is deferred. See the [current position status](/positions/) and [how to apply](/how-to-apply/).
+Most of the 15 doctoral positions are now closed to new applications. [DC06 at DTU](/positions/dc06/) is open for applications until January 31, 2027. Expressions of interest remain open for TU Wien and Imperial. DC01 at DTU and DC15 at TDC NET are opening soon; Ericsson recruitment is deferred. See the [current position status](/positions/) and [how to apply](/how-to-apply/).
 
 ## The project starts
 *1 October 2026*

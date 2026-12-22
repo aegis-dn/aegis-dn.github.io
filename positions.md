@@ -5,10 +5,11 @@ permalink: /positions/
 
 AEGIS will recruit **15 Doctoral Candidates (DCs)** — fully funded, 36-month PhD positions at leading European universities and companies. Each position has its own research project, host, and pair of secondments. You can see all 15 below.
 
-**Recruitment update — December 21, 2026:** Most positions are now closed to new applications. The remaining recruitment is listed below.
+**Recruitment update — December 22, 2026:** Most positions are now closed to new applications. The remaining recruitment is listed below.
 
+- **Open for applications:** [DC06 at DTU](/positions/dc06/), with a deadline of **31 January 2027, 23:59 Danish time**.
 - **Open for expressions of interest:** [DC04 at TU Wien](/positions/dc04/) and [DC05 at Imperial College London](/positions/dc05/).
-- **Opening soon:** [DC01](/positions/dc01/) and [DC06](/positions/dc06/) at DTU, and [DC15 at TDC NET](/positions/dc15/). The TDC NET call is expected in early 2027.
+- **Opening soon:** [DC01 at DTU](/positions/dc01/) and [DC15 at TDC NET](/positions/dc15/). The TDC NET call is expected in early 2027.
 - **Deferred:** [DC14 at Ericsson](/positions/dc14/). Recruitment arrangements will be reviewed in February/March 2027; an opening date is not yet confirmed.
 
 The central portal records expressions of interest. Follow the official host vacancy and its deadline when it is published. Positions marked **closed** below are no longer accepting new applications; selection may still be underway.
@@ -34,7 +35,7 @@ You have, or are close to finishing, an **MSc in Computing, Electronics, Energy 
 | DC3 | [FPGA-Based AI Accelerator Options for Ultra-Low-Carbon Inference](/positions/dc03/) | École Polytechnique Fédérale de Lausanne | Switzerland | <span class="status-badge status-closed">closed</span> |
 | DC4 | [Carbon-Aware Digital Twins for Flexible EDCs](/positions/dc04/) | TU Wien | Austria | <span class="status-badge status-open">open for interest</span> |
 | DC5 | [Privacy-Preserving Energy Flexibility Quantification for EDCs](/positions/dc05/) | Imperial College London | United Kingdom | <span class="status-badge status-open">open for interest</span> |
-| DC6 | [Flexibility Modeling and Forecasting for EDC Fleets](/positions/dc06/) | Technical University of Denmark | Denmark | <span class="status-badge status-soon">opening soon</span> |
+| DC6 | [Flexibility Modeling and Forecasting for EDC Fleets](/positions/dc06/) | Technical University of Denmark | Denmark | <span class="status-badge status-open">open</span> |
 | DC7 | [Carbon-Aware Neural Architecture Search (NAS)](/positions/dc07/) | Technical University of Denmark | Denmark | <span class="status-badge status-closed">closed</span> |
 | DC8 | [Grid-Aware AI Workload Mobility for the Computing Continuum](/positions/dc08/) | Technische Universität Berlin | Germany | <span class="status-badge status-closed">closed</span> |
 | DC9 | [Intent-Driven Power Management and Facilities Control](/positions/dc09/) | Lund University | Sweden | <span class="status-badge status-closed">closed</span> |
